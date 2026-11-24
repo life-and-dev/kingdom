@@ -195,3 +195,10 @@ The vision describes the holy city as the bride, the Lamb's wife, using images o
 ## Conclusion
 
 The biblical hope rests on God's gift: his [kingdom](#the-kingdom-of-heaven) reaches earth, and his [salvation](#salvation) calls for trust and a transformed life. Believers look to [resurrection](#resurrection), [judgment](#judgment), and [eternal life](#afterlife) in God's promised [new earth](#new-earth), where his people honour him and dwell in his presence.
+
+> Then Jesus told his disciples, “If anyone would come after me, let him deny himself and take up his cross and follow me. For [whoever would save his life will lose it](darkness.md), but whoever loses his life for my sake will find it.
+>
+> For what will it profit a man if he gains the whole world and [forfeits his soul](death/judgement.md)?  
+> Or what shall a man give [in return for his soul](life/salvation.md)?
+>
+> For the Son of Man is going to come with his angels in the glory of his Father, and then he will **repay each person according to what he has done**. — Matthew 16:24-27 (ESV)
