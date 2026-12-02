@@ -229,7 +229,7 @@ The Pharisees replied that Jesus's witness is invalid because they do not know h
 >
 > They did not understand that he had been speaking to them about the Father.
 >
-> So Jesus said to them, “When you have lifted up [the Son of Man](https://son.ofgod.info/name/son-of-man), then you will know that I am he, and that [I do nothing on my own authority, but speak just as the Father taught me. And He Who sent me is with me. He has not left me alone, for I always do the things that are pleasing to him.](https://son.ofgod.info/shema/agency)”
+> So Jesus said to them, “When you have lifted up [the Son of Man](https://son.ofgod.info/title/son-of-man), then you will know that I am he, and that [I do nothing on my own authority, but speak just as the Father taught me. And He Who sent me is with me. He has not left me alone, for I always do the things that are pleasing to him.](https://son.ofgod.info/shema/agency)”
 >
 > As he was saying these things, **many believed *[in](https://word.ofgod.info/semantics/en)* him**.
 >
@@ -292,7 +292,7 @@ Peter addresses Israel, identifies Jesus as a man attested by God, says God rais
 
 > Men of Israel, hear these words:
 >
-> Jesus of Nazareth, [**a man** attested to you by God with mighty works and wonders and signs that God did through him in your midst](https://son.ofgod.info/shema/agency), as you yourselves know — this Jesus, delivered up according to **[the definite plan and foreknowledge of God](https://son.ofgod.info/name/word)**, you [crucified and killed](../christ/crucifixion.md) by the hands of **lawless** men. [God raised him up](../death/resurrection.md), loosing the pangs of death, because it was not possible for him to be held by it. For David says concerning him,
+> Jesus of Nazareth, [**a man** attested to you by God with mighty works and wonders and signs that God did through him in your midst](https://son.ofgod.info/shema/agency), as you yourselves know — this Jesus, delivered up according to **[the definite plan and foreknowledge of God](https://son.ofgod.info/title/word)**, you [crucified and killed](../christ/crucifixion.md) by the hands of **lawless** men. [God raised him up](../death/resurrection.md), loosing the pangs of death, because it was not possible for him to be held by it. For David says concerning him,
 >
 >> “‘I saw the Lord always before me, for he is at my right hand that I may not be shaken;  
 >> therefore my heart was glad, and my tongue rejoiced;  
@@ -325,7 +325,7 @@ In this sermon, Peter:
 
 - Identified [Jesus as a human](https://son.ofgod.info/human)
 - Identified [Jesus as God's delegated agent](https://son.ofgod.info/shema/agency)
-- Shows that [Jesus was part of God's definite plan and foreknowledge](https://son.ofgod.info/name/word)
+- Shows that [Jesus was part of God's definite plan and foreknowledge](https://son.ofgod.info/title/word)
 - Testified that Jesus was risen by God by quoting Psalm 16:8-11
 - Points out that Jesus was a descendend of David, fulfilling [prophecies](https://prophecies.ofgod.info/messianic)
 - God exalted Jesus to His right hand as a reference to his received authority
@@ -362,7 +362,7 @@ Peter healed a lame man at the temple (Acts 3:1-8). People recognized the man an
 Some were annoyed by this teaching and the Sadducees arrested them (Acts 4:1-3).
 
 > [!NOTE]
-> Although God is the source of life, the same Greek word translated as "author" could also mean "leader". This is inline with [the purpose of Jesus](https://son.ofgod.info/name/purpose) to be the way, the truth and the life. If Peter intended to communicate that Jesus is *the God of life* he would not have called Jesus "God's servant", blame the Jews for killing Jesus (God is immortal), called Jesus [the "Christ" which means that he was anointed a superior](../christ.md), told the crowned that Jesus was "send by God" or indicated that Jesus is now absent ("whom heaven received until the time...").
+> Although God is the source of life, the same Greek word translated as "author" could also mean "leader". This is inline with [the purpose of Jesus](https://son.ofgod.info/title/purpose) to be the way, the truth and the life. If Peter intended to communicate that Jesus is *the God of life* he would not have called Jesus "God's servant", blame the Jews for killing Jesus (God is immortal), called Jesus [the "Christ" which means that he was anointed a superior](../christ.md), told the crowned that Jesus was "send by God" or indicated that Jesus is now absent ("whom heaven received until the time...").
 
 Many who hear the word believe. Acts 4:4 reports that the number of the men came to about **5000**.
 
@@ -382,7 +382,7 @@ The council unsuccessfully tried to silenced them (Acts 4:13-18).
 >>
 >> The kings of the earth set themselves, and the rulers were gathered together, against the Lord and against **His Anointed**’⁠
 >
-> for truly in this city there were gathered together against **Your holy servant Jesus, whom You anointed**, both Herod and Pontius Pilate, along with the Gentiles and the peoples of Israel, to do whatever your hand and **[Your plan had predestined to take place](https://son.ofgod.info/name/word)**. And now, Lord, look upon their threats and grant to **[Your servants to continue to speak your word](https://son.ofgod.info/shema/agency)** with all boldness, while [You stretch out your hand to heal, and signs and wonders are performed](https://son.ofgod.info/shema/agency) through the name of your holy servant Jesus.” And when they had **prayed**, the place in which they were gathered together was shaken, and they were all filled with the Holy Spirit and **continued to speak the word of God** with boldness.
+> for truly in this city there were gathered together against **Your holy servant Jesus, whom You anointed**, both Herod and Pontius Pilate, along with the Gentiles and the peoples of Israel, to do whatever your hand and **[Your plan had predestined to take place](https://son.ofgod.info/title/word)**. And now, Lord, look upon their threats and grant to **[Your servants to continue to speak your word](https://son.ofgod.info/shema/agency)** with all boldness, while [You stretch out your hand to heal, and signs and wonders are performed](https://son.ofgod.info/shema/agency) through the name of your holy servant Jesus.” And when they had **prayed**, the place in which they were gathered together was shaken, and they were all filled with the Holy Spirit and **continued to speak the word of God** with boldness.
 >
 > Now the full number of **those who believed** were of one heart and soul, and no one said that any of the things that belonged to him was his own, but they had everything in common. And with **great power the apostles were giving their testimony to the resurrection of the Lord Jesus**, and great grace was upon them all. There was not a needy person among them, for as many as were owners of lands or houses sold them and brought the proceeds of what was sold and laid it at the apostles’ feet, and it was distributed to each as any had need. Thus Joseph, who was also called by the apostles Barnabas (which means son of encouragement), a Levite, a native of Cyprus, sold a field that belonged to him and brought the money and laid it at the apostles’ feet.
 >
