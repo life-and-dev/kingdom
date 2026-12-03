@@ -133,7 +133,7 @@ Jesus taught:
 
 And a few chapters later, Jesus expanded on this teaching:
 
-> “When [the Son of Man](https://son.ofgod.info/son-of-man) comes in his glory, and all the angels with him, then he will sit on his glorious throne. Before him will be gathered all the nations, and he will separate people one from another as a shepherd separates the sheep from the goats. And he will place the sheep on his right, but the goats on the left.
+> “When [the Son of Man](https://son.ofgod.info/titles/son-of-man) comes in his glory, and all the angels with him, then he will sit on his glorious throne. Before him will be gathered all the nations, and he will separate people one from another as a shepherd separates the sheep from the goats. And he will place the sheep on his right, but the goats on the left.
 >
 > Then the King will say to those on his right, ‘Come, you who are blessed by [my Father](https://ofgod.info), inherit the kingdom prepared for you from the foundation of the world. For I was hungry and you gave me food, I was thirsty and you gave me drink, I was a stranger and you welcomed me, I was naked and you clothed me, I was sick and you visited me, I was in prison and you came to me.’
 >

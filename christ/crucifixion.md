@@ -49,7 +49,7 @@ These two perspectives are complementary rather than contradictory.
 
 Some interpretations suggest that Jesus made a bargain with the devil by paying with his blood. This reasoning is often based on specific scriptures:
 
-> Jesus called them and said... "[the Son of Man](https://son.ofgod.info/son-of-man) came not to be served but to serve, and to give his life as **a ransom for many**." — Matthew 20:28 (ESV); Mark 10:45
+> Jesus called them and said... "[the Son of Man](https://son.ofgod.info/titles/son-of-man) came not to be served but to serve, and to give his life as **a ransom for many**." — Matthew 20:28 (ESV); Mark 10:45
 
 By definition, a "ransom" is:
 

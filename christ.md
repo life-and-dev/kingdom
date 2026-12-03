@@ -204,7 +204,7 @@ That is why all lost sinners (Matthew 1:21; Luke 19:10; John 3:16-17; Acts 4:12;
 
 God is a righteous and fair judge. He cannot bend the rules of justice to permit sin to go unpunished (Deuteronomy 32:4; Psalm 89:14; Romans 3:5-6).
 
-Therefore, a new blood covenant was needed (Jeremiah 31:31-34; Matthew 26:28; Luke 22:20). Since God is Spirit (John 4:24), He had to use the blood of [the Son of Man](https://son.ofgod.info/son-of-man) to pay the debt of our sin.
+Therefore, a new blood covenant was needed (Jeremiah 31:31-34; Matthew 26:28; Luke 22:20). Since God is Spirit (John 4:24), He had to use the blood of [the Son of Man](https://son.ofgod.info/titles/son-of-man) to pay the debt of our sin.
 
 *Why does God even bother to do this?*
 
@@ -284,7 +284,7 @@ Evidence leads somewhere. If Jesus is who he claimed, the response isn't mere in
 
 It is simply not good enough to know about Jesus. We need to follow him by continuing the work that he had started:
 
-> “When [the Son of Man](https://son.ofgod.info/son-of-man) comes in his glory, and all the angels with him, then he will sit on his glorious throne.
+> “When [the Son of Man](https://son.ofgod.info/titles/son-of-man) comes in his glory, and all the angels with him, then he will sit on his glorious throne.
 >
 > Before him will be gathered all the nations, and he will separate people one from another as a shepherd separates the sheep from the goats. And he will place the sheep on his right, but the goats on the left.
 >

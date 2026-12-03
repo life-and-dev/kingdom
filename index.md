@@ -185,7 +185,7 @@ Paul provided clear warnings about who will be excluded:
 
 But Jesus even set a higher standard:
 
-> When [the Son of Man](https://son.ofgod.info/son-of-man) comes in his glory, and all the angels with him, then he will sit on his glorious throne.
+> When [the Son of Man](https://son.ofgod.info/titles/son-of-man) comes in his glory, and all the angels with him, then he will sit on his glorious throne.
 >
 > Before him will be gathered all the nations, and he will separate people one from another as a shepherd separates the sheep from the goats. And he will place the sheep on his right, but the goats on the left.
 >
