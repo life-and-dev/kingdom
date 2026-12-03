@@ -427,7 +427,7 @@ Various apostles and early Christian leaders provided testimonies regarding the 
 
 The reconciliation sequence is:
 
-1. **While we were enemies**, [Christ](../christ.md) (Lord Jesus, [the son of God](https://son.ofgod.info)) **sacrificed himself** (died) for us.
+1. **While we were enemies**, [Christ](../christ.md) (Lord Jesus, [the son of God](https://son.ofgod.info/titles/son-of-god)) **sacrificed himself** (died) for us.
 2. Christ's sacrifice produced the [blood](#testimonies) which **[justifies](https://eternal.family.net.za/bible/concepts/justification) us**.
 3. The justification, **saves us** from the wrath of God.
 4. Because we are saved, **we are reconciled** to God.

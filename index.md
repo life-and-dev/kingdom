@@ -323,7 +323,7 @@ Comparison:
 | Parable                        | Reality                                                                                               |
 | ------------------------------ | ----------------------------------------------------------------------------------------------------- |
 | The king                       | [God the Father](https://ofgod.info) (Matthew 25:34)                                                  |
-| The king's son                 | [The Son of God](https://son.ofgod.info) (Matthew 3:17)                                               |
+| The king's son                 | [The Son of God](https://son.ofgod.info/titles/son-of-god) (Matthew 3:17)                                               |
 | The feast                      | God the Father's rewards (Matthew 5:12)                                                               |
 | The king's servants            | God's servants like John (Matthew 3:1-3), Jesus (Matthew 4:17) and their disciples (Matthew 28:19-20) |
 | Those who were invited         | Israel (Matthew 3:5-6)                                                                                |

@@ -61,7 +61,7 @@ A "good God" is not a god who allow sin. The Lord God is just and will not bend 
 
 ## Jesus is the Son of God
 
-Note that unlike many [church creeds](/kingdom/church/history) that state you have to belief "Jesus *is* God to be saved", the only biblical requirement is to belief that "Jesus is [**the Son** of God](https://son.ofgod.info)".
+Note that unlike many [church creeds](/kingdom/church/history) that state you have to belief "Jesus *is* God to be saved", the only biblical requirement is to belief that "Jesus is [**the Son** of God](https://son.ofgod.info/titles/son-of-god)".
 
 > For God so loved the world, that He gave His only Son, that whoever believes in him should not perish but have eternal life. For God did not send His Son into the world to condemn the world, but in order that the world might be saved through him. Whoever believes in him is not condemned, but whoever does not believe is condemned already, because he has not believed in the *name [[authority](/bible/concepts/name)]* of the only **Son of God**. -- John 3:16-18 (ESV)
 

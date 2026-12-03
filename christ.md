@@ -145,7 +145,7 @@ Jesus revealed the Father and announced the Kingdom while living the obedient li
 
 Jesus's sacrifice and resurrection are essential to [mediation and reconciliation](#a-human-mediator), while the Gospel also announces the Kingdom and reveals the Father. It cannot be reduced to crucifixion alone. Jesus preached:
 
-> "From that time Jesus began to preach, saying, 'Repent, for **[the kingdom of heaven](index.md)** is at hand.'" — Matthew 4:17 (ESV); Mark 1:15
+> "From that time Jesus began to preach, saying, 'Repent, for **[the kingdom of heaven](titles/son-of-god.md)** is at hand.'" — Matthew 4:17 (ESV); Mark 1:15
 
 This was Jesus's first sermon in his public ministry.
 
@@ -221,7 +221,7 @@ This will allow those who are saved to live forever (John 10:10, 14:6; Romans 6:
 
 ### Purpose
 
-God loves us (John 3:16) and He wants to restore the relationship that was broken by sin (Romans 5:10-11; 2 Corinthians 5:18-19) so that He can **restore our original purpose** that we were created for which is to **expand the [Kingdom of God](index.md)** in partnership with Him.
+God loves us (John 3:16) and He wants to restore the relationship that was broken by sin (Romans 5:10-11; 2 Corinthians 5:18-19) so that He can **restore our original purpose** that we were created for which is to **expand the [Kingdom of God](titles/son-of-god.md)** in partnership with Him.
 
 That is why:
 
@@ -241,11 +241,11 @@ That is why:
 
 So that this Kingdom will glorify God (John 17:1-5).
 
-That is why it is called "The [Kingdom of God](index.md)".
+That is why it is called "The [Kingdom of God](titles/son-of-god.md)".
 
 ## The King
 
-Any kingdom needs a king. Daniel prophesied that the [Kingdom of God](index.md) would have a human king:
+Any kingdom needs a king. Daniel prophesied that the [Kingdom of God](titles/son-of-god.md) would have a human king:
 
 > "I saw in the night visions, and behold, with the clouds of heaven there came one like a **son of man**, and he came to the Ancient of Days and was presented before Him. And to him was given **dominion and glory and a kingdom**, that all peoples, nations, and languages should serve him; his dominion is an everlasting dominion, which shall not pass away, and **his kingdom** one that shall not be destroyed. — Daniel 7:13-14 (ESV)
 

@@ -72,7 +72,7 @@ Paul's explanation does not establish that Abraham, David or other earlier belie
 > - `Kingdom` teaching about [the Kingdom of God](../index.md)
 > - `Resurrection` a call to trust ([belief](https://word.ofgod.info/terms/faith)) that God will resurrect the [death](../death.md)
 > - `Judgement` warning about future [resurrection](../death/resurrection.md) or [judgement](../death/judgement.md)
-> - `Jesus=God` teaching that [Jesus is the Supreme God](https://son.ofgod.info/divine). Titles such as [Son of God](https://son.ofgod.info), [Christ](../christ.md) or [Lord](https://ofgod.info/name#lord) [do not establish that identification](https://son.ofgod.info/name).
+> - `Jesus=God` teaching that [Jesus is the Supreme God](https://son.ofgod.info/divine). Titles such as [Son of God](https://son.ofgod.info/titles/son-of-god), [Christ](../christ.md) or [Lord](https://ofgod.info/name#lord) [do not establish that identification](https://son.ofgod.info/name).
 > - `Repent` a call to [repent from sin](repentance.md) or to live in good standing with God ([righteously](righteousness.md)). This is not to be confused with a request to a once off sin confession or *Sinner's Prayer*. Instead "repentance" is often describe as a changed lifestyle (turn from wicked ways).
 > - `Baptize` a call to baptism in response for salvation or forgiveness
 > - `Laws` a call to love God by obeying His laws or the commands from the Father given by His Son.

@@ -494,7 +494,7 @@ Saul recalls that Ananias said:
 > And immediately **he proclaimed Jesus** in the synagogues, saying, **“He is the Son of God.”** — Acts 9:19-20 (ESV)
 
 > [!WARNING]
-> "Proclaiming Jesus" does not mean proclaiming *[Jesus is God](https://son.ofgod.info/divine)*. Paul proclaimed that Jesus is ["the Son of God"](https://son.ofgod.info) which is a Messianic title and shows his relationship with God. However, [Trinitarians](https://son.ofgod.info/trinity) interpret "the Son" as a member of the Trinity accordingly to [Creeds written by the church in the fourth century](https://son.ofgod.info/trinity/development).
+> "Proclaiming Jesus" does not mean proclaiming *[Jesus is God](https://son.ofgod.info/divine)*. Paul proclaimed that Jesus is ["the Son of God"](https://son.ofgod.info/titles/son-of-god) which is a Messianic title and shows his relationship with God. However, [Trinitarians](https://son.ofgod.info/trinity) interpret "the Son" as a member of the Trinity accordingly to [Creeds written by the church in the fourth century](https://son.ofgod.info/trinity/development).
 >
 > Saul himself differentiated between "The God of our fathers" and "the Righteous One". He obeys Jesus' instructions and testify as a witness for Jesus which was significant for someone like Saul who previously persecuted Christians. However, Saul did not replace the God of their fathers with Jesus.
 

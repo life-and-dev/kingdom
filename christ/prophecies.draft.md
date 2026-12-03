@@ -5,7 +5,7 @@ keywords: messianic prophecy, Old Testament prophecies, Jesus fulfills prophecy,
 
 # Fulfilled Prophecies about Jesus
 
-- To Christians, he is [the Christ](../christ.md), [the Son of God](https://son.ofgod.info) and [the Son of Man](https://son.ofgod.info/titles/son-of-man)
+- To Christians, he is [the Christ](../christ.md), [the Son of God](https://son.ofgod.info/titles/son-of-god)titles/son-of-god) and [the Son of Man](https://son.ofgod.info/titles/son-of-man)
 - To Muslims, he is a revered prophet, born of a virgin, but not God's Son
 - To Jews, he was a teacher who didn't fulfill messianic prophecies
 - To secularists, he was perhaps a wise moral teacher, but nothing more
@@ -176,11 +176,11 @@ Isaiah prophesied that the Messiah would judge and strike the wicked. Jesus conf
 
 Regarding the judgement Isaiah prophecied, Jesus warned:
 
-> For the Father judges no one, but has given **all judgment to [the Son](https://son.ofgod.info)**, that all may honor the Son, just as they honor the Father. Whoever does not honor the Son does not honor the Father who sent him.
+> For the Father judges no one, but has given **all judgment to [the Son](https://son.ofgod.info/titles/son-of-god)**, that all may honor the Son, just as they honor the Father. Whoever does not honor the Son does not honor the Father who sent him.
 >
 > Truly, truly, I say to you, **whoever hears my word and believes Him who sent me has eternal life. He does not come into judgment**, but has passed from death to life.
 >
-> Truly, truly, I say to you, an hour is coming, and is now here, when the dead will hear the voice of [the Son of God](https://son.ofgod.info), and **those who hear will live**. For as the Father has life in himself, so **He has granted the Son** also to have life in himself. And **He has given him authority to execute judgment**, because he is [the Son of Man](https://son.ofgod.info/titles/son-of-man). Do not marvel at this, for an hour is coming when all who are in the tombs will hear his voice and come out, those who have done good to **the resurrection of life**, and those who have done evil to **the resurrection of judgment**. 
+> Truly, truly, I say to you, an hour is coming, and is now here, when the dead will hear the voice of [the Son of God](https://son.ofgod.info/titles/son-of-god), and **those who hear will live**. For as the Father has life in himself, so **He has granted the Son** also to have life in himself. And **He has given him authority to execute judgment**, because he is [the Son of Man](https://son.ofgod.info/titles/son-of-man). Do not marvel at this, for an hour is coming when all who are in the tombs will hear his voice and come out, those who have done good to **the resurrection of life**, and those who have done evil to **the resurrection of judgment**. 
 >
 > I can do nothing on my own. **As I hear, I judge, and my judgment is just**, because I seek not my own will but the will of Him who sent me.
 >

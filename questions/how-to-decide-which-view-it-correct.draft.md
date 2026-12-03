@@ -39,7 +39,7 @@ This is why major church denominations, which can afford bible translation proje
 * Try to keep your interpretation as simple as possible. Do not "spiritualize" (complicate) the Bible.
 * The original Bible was not written for the English speaker of the 21st century. Read it from the cultural perspective in the author's ancient days and try to image how a Jew or a Greek person would have understood such a message, who never attended any [modern day church](/kingdom/church) sermons. For example:
   * In Jesus times, Paul's letters were not written yet. How were the Jews supposed to know about the ["incarnation" of God](/god/son/essence/as-god/incarnation)?
-  * The Jews had a monotheism religion. How would **they** understand Jesus when he made statements like "I am [the son of God](https://son.ofgod.info)"?
+  * The Jews had a monotheism religion. How would **they** understand Jesus when he made statements like "I am [the son of God](https://son.ofgod.info/titles/son-of-god)"?
   * In the absence of church creeds and modern Christian books or theology, how would the Jews understand John's writing about ["the word of God"](/bible/concepts/words)? 
   * The Jews expected a Messiah (Christ) based on their prophecies. Did Jesus meet these criteria?
   * Why were the genealogies such a big deal to the Jews?
