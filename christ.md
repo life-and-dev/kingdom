@@ -5,7 +5,13 @@ keywords: Jesus Christ, Messiah, Kingdom of God, Gospel of the Kingdom, reconcil
 
 # Christ: God's Anointed King
 
-["Christ"](https://kingdom.ofgod.info/christ) is the Greek form of "Messiah" as explained by John himself (John 1:41, 4:25). Messiah is an English translation of the Hebrew word [mashiyach](https://biblehub.com/hebrew/4899.htm) pronounced mah-shee'-akh. Both Christ and Messiah means **the annointed one**.
+["Christ"](https://kingdom.ofgod.info/christ) is the Greek form of "Messiah" is explained by John:
+
+> He first found his own brother Simon and said to him, “We have found **the Messiah**” (**which means Christ**). — John 1:41 (ESV)
+
+> The woman said to him, “I know that **Messiah** is coming (**he who is called Christ**). When he comes, he will tell us all things.” — John 4:25 (ESV)
+
+Messiah is an English translation of the Hebrew word [mashiyach](https://biblehub.com/hebrew/4899.htm) pronounced mah-shee'-akh. Both Christ and Messiah means **the anointed one**.
 
 > As for the word that He sent to Israel, preaching good news of peace through Jesus **Christ** (he is Lord of all), you yourselves know what happened throughout all Judea, beginning from Galilee after the baptism that John proclaimed: how **God anointed Jesus** of Nazareth with the Holy Spirit and with power. He went about doing good and healing all who were oppressed by the devil, **for God was with him**. — Acts 10:36-38 (ESV)
 
