@@ -17,7 +17,7 @@ Messiah is an English translation of the Hebrew word [mashiyach](https://biblehu
 
 ## Jesus Christ
 
-To differenciate between other anointed kings, the apostles often used the term "Jesus Christ":
+To differenciate between other anointed kings, the apostles often used the phrases like "Jesus Christ" or "Christ Jesus":
 
 > As for the word that He sent to Israel, preaching good news of peace through **Jesus Christ** (he is Lord of all), you yourselves know what happened throughout all Judea, beginning from Galilee after the baptism that John proclaimed: how **God anointed Jesus** of Nazareth with the Holy Spirit and with power. He went about doing good and healing all who were oppressed by the devil, **for God was with him**. — Acts 10:36-38 (ESV)
 
@@ -28,6 +28,8 @@ Paul introduces Jesus as the anointed one (Christ), a human descended from David
 > Paul, a servant of **Christ Jesus**, called to be an apostle, set apart for the gospel of God, which He promised beforehand [through His prophets](https://son.ofgod.info/shema/agency) in the holy Scriptures, concerning His son, who was [descended from David according to the flesh](https://son.ofgod.info/human) and was **declared** to be [the Son of God](https://son.ofgod.info/titles/son-of-god) in power according to the Spirit of holiness by [his resurrection from the dead](https://son.ofgod.info/divine/resurrection-of-jesus), Jesus **Christ** our Lord, — Romans 1:1-4 (ESV)
 
 This shows Jesus did not independantly had divine authority by nature. In addition Paul also introduces Jesus as "the Son" who was "resurrected from the dead" by "the Spirit of holiness". This sets Jesus distinct from the Father and the Spirit as a human that was anointed by God. Paul wrote these words after Jesus exaltation and does not mention *[a second divine nature](../dual-nature.md)*.
+
+What sets Jesus Christ apart from other anointed kings is that this king rule over the world and all nations.
 
 ## What the Prophets Emphasized
 
