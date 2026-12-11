@@ -5,6 +5,8 @@ keywords: Jesus Christ, Messiah, Kingdom of God, Gospel of the Kingdom, reconcil
 
 # Christ: God's Anointed King
 
+Many peopple mistakenly believe that "Christ" is an exclusive [name](https://son.ofgod.info/name) or [title for Jesus](https://son.ofgod.info/titles).
+
 ["Christ"](https://kingdom.ofgod.info/christ) is the Greek form of "Messiah" is explained by John:
 
 > He first found his own brother Simon and said to him, “We have found **the Messiah**” (**which means Christ**). — John 1:41 (ESV)
@@ -13,9 +15,19 @@ keywords: Jesus Christ, Messiah, Kingdom of God, Gospel of the Kingdom, reconcil
 
 Messiah is an English translation of the Hebrew word [mashiyach](https://biblehub.com/hebrew/4899.htm) pronounced mah-shee'-akh. Both Christ and Messiah means **the anointed one**.
 
-> As for the word that He sent to Israel, preaching good news of peace through Jesus **Christ** (he is Lord of all), you yourselves know what happened throughout all Judea, beginning from Galilee after the baptism that John proclaimed: how **God anointed Jesus** of Nazareth with the Holy Spirit and with power. He went about doing good and healing all who were oppressed by the devil, **for God was with him**. — Acts 10:36-38 (ESV)
+## Jesus Christ
+
+To differenciate between other anointed kings, the apostles often used the term "Jesus Christ":
+
+> As for the word that He sent to Israel, preaching good news of peace through **Jesus Christ** (he is Lord of all), you yourselves know what happened throughout all Judea, beginning from Galilee after the baptism that John proclaimed: how **God anointed Jesus** of Nazareth with the Holy Spirit and with power. He went about doing good and healing all who were oppressed by the devil, **for God was with him**. — Acts 10:36-38 (ESV)
 
 To be anointed as the king, prophet, saviour and so forth, you need a superior authority. In Jesus' case this superior authority is God Himself. Peter explains that as God's anointed, [Jesus act on behalf of God](https://son.ofgod.info/shema/agency) with His power, for example he was able to heal those oppressed by the devil. Then Peter explains, this is possible because "God was with him".
+
+Paul introduces Jesus as the anointed one (Christ), a human descended from David's lineage, that was "declared to be the Son of God".
+
+> Paul, a servant of **Christ Jesus**, called to be an apostle, set apart for the gospel of God, which He promised beforehand [through His prophets](https://son.ofgod.info/shema/agency) in the holy Scriptures, concerning His son, who was [descended from David according to the flesh](https://son.ofgod.info/human) and was **declared** to be [the Son of God](https://son.ofgod.info/titles/son-of-god) in power according to the Spirit of holiness by [his resurrection from the dead](https://son.ofgod.info/divine/resurrection-of-jesus), Jesus **Christ** our Lord, — Romans 1:1-4 (ESV)
+
+This shows Jesus did not independantly had divine authority by nature. In addition Paul also introduces Jesus as "the Son" who was "resurrected from the dead" by "the Spirit of holiness". This sets Jesus distinct from the Father and the Spirit as a human that was anointed by God. Paul wrote these words after Jesus exaltation and does not mention *[a second divine nature](../dual-nature.md)*.
 
 ## What the Prophets Emphasized
 
