@@ -36,11 +36,11 @@ Isaiah first calls the literal captives of Jerusalem:
 
 Secondly, Isaiah identified the [Christ](../christ.md) as God's servant:
 
-> Behold, **My servant** shall **act wisely**; *(John 7:15-16)*  
+> Behold, **[My servant](https://son.ofgod.info/human/serve-god.md)** shall **act wisely**; *(John 7:15-16)*  
 > he **shall be high and lifted up, and shall be exalted**. *(Philippians 2:5-11)*  
 >
 > As many were astonished at you  
-> (**his appearance was so marred, beyond human semblance**, and his form beyond that of the children of mankind)  
+> (**his appearance was so marred, beyond [human](https://son.ofgod.info/human) semblance**, and his form beyond that of the children of mankind)  
 > so shall he **sprinkle many nations**.  
 >
 > Kings shall shut their mouths because of him, for that which has not been told them they see, and that which they have not heard they understand.  
@@ -48,11 +48,11 @@ Secondly, Isaiah identified the [Christ](../christ.md) as God's servant:
 > Who has believed what he has heard from us? *(Romans 10:16)*  
 > And to whom has the arm of the LORD been revealed?  
 >
-> For **he grew up** before Him like a young plant, and like a root out of dry ground; *(Luke 2:52)*  
+> For **[he grew up](https://son.ofgod.info/human#growth-and-learning)** before Him like a young plant, and like a root out of dry ground; *(Luke 2:52)*  
 > he had **no form or majesty** that we should look at him, and no beauty that we should desire him. *(John 7:24; Matthew 11:8)*  
 >
 > He was **despised and rejected by men**, *(John 7:1-9; Matthew 11:9)*  
-> a man of sorrows, and acquainted with grief;  
+> **[a man](https://son.ofgod.info/human)** of sorrows, and acquainted with grief;  
 > and as one from whom men hide their faces he was despised, and we esteemed him not.  
 > Surely he has borne our griefs and carried our sorrows;  
 > yet we esteemed him **stricken, smitten by God, and afflicted**.  
@@ -62,25 +62,28 @@ Secondly, Isaiah identified the [Christ](../christ.md) as God's servant:
 >
 > All we like sheep have gone astray; *(John 10:11-18; Mark 14:27)*  
 > we have turned — every one — to his own way;  
-> and **the LORD has laid on him the iniquity of us all**.  
+> and **[the LORD](https://ofgod.info/name) has laid on him the iniquity of us all**.  
 >
 > He was **oppressed**, and he was **afflicted, yet he opened not his mouth**;  
 > **like a lamb that is led to the slaughter**, and like a sheep that before its shearers is silent, so **he opened not his mouth**. *(John 1:29; 1 Peter 1:19; Revelation 1:17)*  
 >
 > **By oppression and judgment he was taken away**;  
-> and as for his generation, who considered that he was **[cut off out of the land of the living](https://eternal.family.net.za/bible/idioms#cut-off), stricken for the transgression of my people**?  
+> and as for his generation, who considered that he was **[cut off out of the land of the living](https://word.ofgod.info/idioms/cut-off), stricken for the transgression of my people**?
 >
 > And they made **his grave with the wicked and with a rich man in his death**, although he had **done no violence**, and there was **no deceit in his mouth**.  
 > Yet it was the will of the LORD to crush him;  
-> he has put him to grief;  
-> when his soul makes an **[offering for guilt](https://word.ofgod.info/terms/offering)**, He shall see his offspring; **He shall prolong his days**;  
+> He has put him to grief;  
+> when **his soul makes an [offering for guilt](https://word.ofgod.info/terms/offering)**,
+> he shall see his offspring; **He shall prolong his days**;  
 > the will of the LORD shall prosper in his hand.  
 >
 > Out of the anguish of his soul he shall see and be satisfied;  
-> by his knowledge shall the righteous one, My servant, make many to be accounted righteous, and **he shall bear their iniquities**.  
+> by his knowledge shall the [righteous](../life/righteousness.md) one,  
+> My servant, **make many to be accounted righteous**, and **he shall bear their iniquities**.  
 > Therefore I will divide him a portion with the many, and he shall divide the spoil with the strong, *(Revelation 1:5-6)*  
 > because he **poured out his soul to death** and **was numbered with the transgressors**; *(Luke 22:37)*  
-> yet **he bore the sin of many**, and makes intercession for the transgressors.
+> yet **he bore the sin of many**, *(Hebrews 9:28; 1 Peter 2:24)*
+> and makes intercession for the transgressors. *(Romans 8:34)*
 >
 > — Isaiah 52:13 - 53:12 (ESV)
 
