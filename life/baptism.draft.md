@@ -37,7 +37,7 @@ The accounts in Acts show people hearing the message, believing and responding p
 
 Water is explicit in these accounts, and going down into water and burial imagery fit immersion (Acts 8:36-39; Romans 6:3-4). These passages do not settle every exact motion or rule on alternatives. Nor do they prescribe one place, clothing, number of dips, hand placement or speaking in tongues for every baptism (Acts 2:38-41, 8:35-39, 10:44-48, 16:30-34).
 
-Jesus instructed baptism “in the name of the Father and of the Son and of the Holy Spirit” (Matthew 28:19, ESV). Acts also describes baptism in Jesus' name (Acts 8:16, 10:48, 19:5). Jesus' instruction and the descriptions in Acts both stand. The narratives do not provide a transcript of the baptiser's words, and Acts 22:16 describes the person being baptised calling on Jesus' name. The descriptions in Acts alone do not establish a fixed script for the baptiser or cancel Jesus' instruction.
+Jesus instructed baptism “in the name of the Father and of the Son and of the Holy Spirit” (Matthew 28:19). Acts also describes baptism in Jesus' name (Acts 8:16, 10:48, 19:5). Jesus' instruction and the descriptions in Acts both stand. The narratives do not provide a transcript of the baptiser's words, and Acts 22:16 describes the person being baptised calling on Jesus' name. The descriptions in Acts alone do not establish a fixed script for the baptiser or cancel Jesus' instruction.
 
 Household accounts do not state a universal age rule (Acts 16:14-15,30-34). Acts 19:3-5 records the correction of disciples who had received John's baptism; it does not establish a blanket rule to repeat baptism for every procedural difference. For further examples, see [responses after Christ](salvation/examples.md#examples-after-christ).
 

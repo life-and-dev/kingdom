@@ -35,7 +35,7 @@ To hallow the Father's [name](../../word/terms/name.md) is to treat him as holy,
 
 ### Your kingdom come; your will be done
 
-The petition asks for the Father's rule and purposes to take effect on earth (Matthew 6:10). It also calls us to seek his kingdom rather than make our own concerns ultimate (Matthew 6:33). Jesus himself prayed, “not as I will, but as **you will**” (Matthew 26:39, ESV). Prayer in his [name](../../word/terms/name.md) is not a way to force the Father to approve selfish plans (James 4:3; 1 John 5:14).
+The petition asks for the Father's rule and purposes to take effect on earth (Matthew 6:10). It also calls us to seek his kingdom rather than make our own concerns ultimate (Matthew 6:33). Jesus himself prayed, “not as I will, but as **you will**” (Matthew 26:39). Prayer in his [name](../../word/terms/name.md) is not a way to force the Father to approve selfish plans (James 4:3; 1 John 5:14).
 
 ### Give us this day our daily bread
 
@@ -47,13 +47,13 @@ Jesus explicitly returns to this petition immediately after the prayer: if we fo
 
 ### Lead us not into temptation, but deliver us from evil
 
-We ask the Father to guard us in trials and rescue us from evil (Matthew 6:13). Scripture does not describe God as enticing people to sin: “God cannot be tempted with evil, and he himself **tempts no one**” (James 1:13, ESV). Jesus later told his disciples, “**Watch and pray** that you may not enter into temptation” (Matthew 26:41, ESV). Matthew 7:6, on pearls and pigs, addresses another matter; it is not an explanation of this petition. The phrase “from evil” can also be rendered “from the evil one,” so the request need not be limited to a single kind of danger.
+We ask the Father to guard us in trials and rescue us from evil (Matthew 6:13). Scripture does not describe God as enticing people to sin: “God cannot be tempted with evil, and he himself **tempts no one**” (James 1:13). Jesus later told his disciples, “**Watch and pray** that you may not enter into temptation” (Matthew 26:41). Matthew 7:6, on pearls and pigs, addresses another matter; it is not an explanation of this petition. The phrase “from evil” can also be rendered “from the evil one,” so the request need not be limited to a single kind of danger.
 
 ## The doxology and the ending
 
 Some translations include “For Yours is the **kingdom** and the **power** and the **glory** forever. **Amen**” at Matthew 6:13 (NKJV); the ESV omits this traditional doxology from its main text and notes it as a manuscript addition in a footnote. Luke's version does not contain it (Luke 11:2–4). These differences do not establish when or why the doxology entered Matthew's text. In the ESV, Matthew 6:13 is followed by teaching about forgiveness (Matthew 6:14–15).
 
-The textual question does not establish that prayers must end with “Amen,” nor that saying “Amen” somehow ends the Father's attention. Paul's instruction to “**pray without ceasing**” (1 Thessalonians 5:17, ESV) calls for a continuing practice of prayer, not one uninterrupted spoken prayer.
+The textual question does not establish that prayers must end with “Amen,” nor that saying “Amen” somehow ends the Father's attention. Paul's instruction to “**pray without ceasing**” (1 Thessalonians 5:17) calls for a continuing practice of prayer, not one uninterrupted spoken prayer.
 
 ## Jesus' example and his name
 
@@ -63,19 +63,19 @@ Jesus tells his disciples to ask the Father in his [name](../../word/terms/name.
 
 ## Prayer with others
 
-Paul urges prayers and thanksgivings for **all people**, including rulers (1 Timothy 2:1–4). He also asks men to pray in every place, “lifting **holy hands** without anger or quarreling” (1 Timothy 2:8, ESV). The emphasis includes reconciliation and a holy manner of life; the text does not forbid folded hands or require one posture at every prayer. Ezra knelt and spread out his hands when praying (Ezra 9:5). Jesus' warning against showy prayer concerns the desire to be seen, not the mere fact that others are present (Matthew 6:5–6).
+Paul urges prayers and thanksgivings for **all people**, including rulers (1 Timothy 2:1–4). He also asks men to pray in every place, “lifting **holy hands** without anger or quarreling” (1 Timothy 2:8). The emphasis includes reconciliation and a holy manner of life; the text does not forbid folded hands or require one posture at every prayer. Ezra knelt and spread out his hands when praying (Ezra 9:5). Jesus' warning against showy prayer concerns the desire to be seen, not the mere fact that others are present (Matthew 6:5–6).
 
 ## Who receives prayer?
 
 ### The Father and direct addresses to Jesus
 
-Jesus' model prayer addresses the Father (Matthew 6:9), and his instruction about asking in his name identifies the Father as the one asked (John 16:23). Yet a blanket claim that believers never address Jesus directly would go beyond the evidence: Stephen says, “**Lord Jesus, receive my spirit**” (Acts 7:59, ESV). The ESV also reads “If you **ask me** anything in my name, I will do it” (John 14:14); some manuscripts omit “me.” The reading and the significance of direct addresses are discussed further in this [article on prayer to Jesus](https://son.ofgod.info/shema/prayer-to-jesus). Neither passage changes the addressee of the Lord's Prayer: the Father.
+Jesus' model prayer addresses the Father (Matthew 6:9), and his instruction about asking in his name identifies the Father as the one asked (John 16:23). Yet a blanket claim that believers never address Jesus directly would go beyond the evidence: Stephen says, “**Lord Jesus, receive my spirit**” (Acts 7:59). The ESV also reads “If you **ask me** anything in my name, I will do it” (John 14:14); some manuscripts omit “me.” The reading and the significance of direct addresses are discussed further in this [article on prayer to Jesus](https://son.ofgod.info/shema/prayer-to-jesus). Neither passage changes the addressee of the Lord's Prayer: the Father.
 
 ### The Holy Spirit, angels, and the dead
 
 Jesus teaches disciples to ask the Father for good gifts; Luke explicitly mentions the Holy Spirit among those gifts (Matthew 7:7–11; Luke 11:13). These passages do not instruct disciples to direct prayer to the Holy Spirit. The [Spirit of God](../../ofgod/spirit/the-spirit-of-god.draft.md) is not presented as a competing recipient of the model prayer.
 
-Paul warns against **worship of angels** (Colossians 2:18–19), but that warning alone does not equate every mention of angels with prayer to them. His teaching identifies “**one God**” and “**one mediator between God and men, the man Christ Jesus**” (1 Timothy 2:5, ESV). Scripture also directs people away from consulting the dead and toward their God (Isaiah 8:19; compare Leviticus 19:31). These texts give no reason to replace the Father as the addressee Jesus taught.
+Paul warns against **worship of angels** (Colossians 2:18–19), but that warning alone does not equate every mention of angels with prayer to them. His teaching identifies “**one God**” and “**one mediator between God and men, the man Christ Jesus**” (1 Timothy 2:5). Scripture also directs people away from consulting the dead and toward their God (Isaiah 8:19; compare Leviticus 19:31). These texts give no reason to replace the Father as the addressee Jesus taught.
 
 ## Conclusion
 

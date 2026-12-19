@@ -21,7 +21,7 @@ The Kingdom of Heaven is [God's everlasting rule](index.md#when-is-the-kingdom-o
 
 God the Father has given Jesus authority to rule under Him (Matthew 28:18; 1 Corinthians 15:28). Jesus announced that the Kingdom had drawn near, called people to repent and believe the good news, and demonstrated God's concern through healing and deliverance (Mark 1:14-15; Matthew 4:23).
 
-Jesus later described the Kingdom as having arrived. When he cast out demons by God's Spirit, he said that the Kingdom of God **“has come upon you”** (Matthew 12:28, ESV).
+Jesus later described the Kingdom as having arrived. When he cast out demons by God's Spirit, he said that the Kingdom of God **“has come upon you”** (Matthew 12:28).
 
 Paul also wrote that God had delivered believers from the domain of darkness and transferred them into the Kingdom of his beloved Son (Colossians 1:13). This describes belonging to the Kingdom as a present reality.
 
