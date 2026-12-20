@@ -123,7 +123,7 @@ and this is how God respond:
 
 Jesus very first teaching recorded by Matthew 5-7, was about "the Kingdom of Heaven" and he opens with the statement:
 
-> Blessed are [the poor in spirit](https://eternal.family.net.za/bible/idioms#poor-in-the-spirit): **for theirs is the kingdom of heaven**. — Matthew 5:3 (ESV)
+> Blessed are [the poor in spirit](https://word.ofgod.info/idioms/poor-in-spirit): **for theirs is the kingdom of heaven**. — Matthew 5:3 (ESV)
 
 This is perhaps a reference to:
 
@@ -169,9 +169,9 @@ And then James also warned:
 
 > Now when they heard this **they were cut to the heart**, and said to Peter and the rest of the apostles, “Brothers, what shall we do?”
 >
-> And Peter said to them, “[Repent](https://eternal.family.net.za/eternal/saved/repent) and [be baptized](https://eternal.family.net.za/eternal/saved/baptize) every one of you in [the name](https://word.ofgod.info/terms/name) of [Jesus](https://eternal.family.net.za/god/son) [Christ](christ.md) for the forgiveness of your [sins](https://eternal.family.net.za/bible/concepts/sin), and you will receive [the gift](https://eternal.family.net.za/god/spirit/gifts) of [the Holy Spirit](https://eternal.family.net.za/god/spirit). For [the promise](https://eternal.family.net.za/god/covenants/christ) is for you and for your children and for all who are far off, everyone whom [the Lord](https://ofgod.info/name#lord) our [God](https://eternal.family.net.za/god) calls to himself.”
+> And Peter said to them, “[Repent](life/repentance.md) and [be baptized](https://eternal.family.net.za/eternal/saved/baptize) every one of you in [the name](https://word.ofgod.info/terms/name) of [Jesus](https://eternal.family.net.za/god/son) [Christ](christ.md) for the forgiveness of your [sins](darkness.md), and you will receive [the gift](https://eternal.family.net.za/god/spirit/gifts) of [the Holy Spirit](https://eternal.family.net.za/god/spirit). For [the promise](covenants/christ.md) is for you and for your children and for all who are far off, everyone whom [the Lord](https://ofgod.info/name#lord) our [God](https://word.ofgod.info/terms/god) calls to himself.”
 >
-> And with many other words he bore witness and continued to exhort them, saying, [“Save yourselves from this crooked generation.”](https://eternal.family.net.za/eternal/saved)
+> And with many other words he bore witness and continued to exhort them, saying, [“Save yourselves from this crooked generation.”](life/salvation.md)
 >
 > So those who received his word were baptized, and there were **added that day about three thousand souls**.
 >
@@ -219,7 +219,7 @@ But Jesus even set a higher standard:
 
 ## Who rules over the Kingdom of God?
 
-> **The LORD ([YHWH](https://eternal.family.net.za/god/name#yhwh)) has established his throne in the heavens, and His kingdom rules over all.**
+> **The LORD ([YHWH](https://ofgod.info/name#yhwh)) has established his throne in the heavens, and His kingdom rules over all.**
 >
 > Bless the LORD, O you His angels, you mighty ones who do His word, obeying the voice of His word!  
 > Bless the LORD, all His hosts, His ministers, who do His will!  
