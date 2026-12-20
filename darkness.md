@@ -644,12 +644,12 @@ None of us is invincible. We all need to be on guard and willing to fight back f
 
 The "armor of God" is:
 
-1. [truth](https://eternal.family.net.za/bible/metaphors/light): Guard your [reputation](https://word.ofgod.info/terms/name) by speaking the truth (2 Corinthians 6:7)
-2. [righteousness](life/righteousness.md): Guard your heart against [idols](https://eternal.family.net.za/bible/concepts/idolatry) by [loving God instead](https://eternal.family.net.za/eternal/saved/love) (1 Thessalonians 5:8; 2 Corinthians 6:6)
+1. [truth](light.md): Guard your [reputation](https://word.ofgod.info/terms/name) by speaking the truth (2 Corinthians 6:7)
+2. [righteousness](life/righteousness.md): Guard your heart against [idols](https://word.ofgod.info/terms/idolatry) by [loving God instead](https://eternal.family.net.za/eternal/saved/love) (1 Thessalonians 5:8; 2 Corinthians 6:6)
 3. [the good news](https://eternal.family.net.za/bible/concepts/testimony): [Spread the revelation of God's Kingdom](https://eternal.family.net.za/bible/concepts/testimony)
-4. [faith/trust](https://eternal.family.net.za/life/faith): [Trust God](https://eternal.family.net.za/bible/concepts/faith) when under attack in difficult times
-5. [salvation](https://eternal.family.net.za/bible/concepts/salvation): Guard your mind against temptations, [sin](https://eternal.family.net.za/bible/concepts/sin) and condemnation (1 Thessalonians 5:8-9; Romans 12:2)
-6. [word of God](https://son.ofgod.info/word): Obey God's word (1 John 2:3-6)
+4. [faith/trust](https://word.ofgod.info/terms/faith): [Trust God](https://word.ofgod.info/terms/faith) when under attack in difficult times
+5. [salvation](life/salvation.md): Guard your mind against temptations, [sin](https://eternal.family.net.za/bible/concepts/sin) and condemnation (1 Thessalonians 5:8-9; Romans 12:2)
+6. [word of God](https://son.ofgod.info/titles/word): Obey God's word (1 John 2:3-6)
 7. [prayer & supplication](https://eternal.family.net.za/life/prayer): Persevere by earnestly and [humbly](https://eternal.family.net.za/bible/concepts/humility) praying for all the saints (Romans 12:12)
 
 ### The Importance of Prayer

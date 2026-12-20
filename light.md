@@ -281,11 +281,11 @@ God's glory is light:
 
 > Arise, shine;  
 > For **your light** has come!  
-> And **[the glory](https://eternal.family.net.za/bible/concepts/glory) of the LORD** *([YHWH](https://eternal.family.net.za/bible/father/name#yhwh))* is risen upon you.  
+> And **[the glory](https://word.ofgod.info/terms/glory) of the LORD** *([YHWH](https://ofgod.info/name#yhwh))* is risen upon you.  
 > For behold, the darkness shall cover the earth,  
 > And deep darkness the people;  
 > But the LORD will arise over you,  
-> And **[His glory](https://eternal.family.net.za/bible/concepts/glory) will be seen upon you**.  
+> And **[His glory](https://word.ofgod.info/terms/glory) will be seen upon you**.  
 > The Gentiles shall come to **your light**,  
 > And kings to **the brightness of your rising**.  
 > “Lift up your eyes all around, and see:  
@@ -315,15 +315,15 @@ Because God glorifies Christ, Christ's glory is [the lamp of God's light](#what-
 
 The reason why God "lights our lamp" is so that we can be a light to others:
 
-> **I will make you as a light** for the nations, that **My [salvation](https://eternal.family.net.za/eternal/saved)** may reach to the end of the earth. — Isaiah 49:6 (ESV)
+> **I will make you as a light** for the nations, that **My [salvation](life/salvation.md)** may reach to the end of the earth. — Isaiah 49:6 (ESV)
 
 This is also quoted by Paul:
 
 > For so the Lord has commanded us, saying,
 >
->> “ ‘**I have made you a light** for the Gentiles, that **you may bring [salvation](https://eternal.family.net.za/eternal/saved)** to the ends of the earth.’ ”
+>> “ ‘**I have made you a light** for the Gentiles, that **you may bring [salvation](life/salvation.md)** to the ends of the earth.’ ”
 >
-> And when the Gentiles heard this, they began rejoicing and glorifying [the word](https://son.ofgod.info/word) of the Lord, and as many as were appointed to [eternal life](https://eternal.family.net.za/eternal/new-earth) [believed](https://eternal.family.net.za/life/faith). And **[the word](https://son.ofgod.info/word) of the Lord was spreading** throughout the whole region.
+> And when the Gentiles heard this, they began rejoicing and glorifying [the word](https://son.ofgod.info/titles/word) of the Lord, and as many as were appointed to [eternal life](life.md) [believed](https://word.ofgod.info/terms/faith). And **[the word](https://son.ofgod.info/titles/word) of the Lord was spreading** throughout the whole region.
 >
 > — Acts 13:47-49 (ESV)
 
