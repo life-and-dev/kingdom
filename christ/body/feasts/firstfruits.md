@@ -83,7 +83,7 @@ Joshua does not name a sheaf, a priest, or waving. It is probable only, not an e
 
 Declare Sabbath interpretation before calculating.
 
-See [shared formula table](../feasts.draft.md#reasonable-inference). Under its declared inputs, Gregorian output is exact only after stated calendar method, location, time zone, month lengths, intercalation, and Sabbath interpretation. Formula: $W_y$, under declared Leviticus 23:15 Sabbath interpretation and harvest and land condition.
+See [shared formula table](../feasts.md#reasonable-inference). Under its declared inputs, Gregorian output is exact only after stated calendar method, location, time zone, month lengths, intercalation, and Sabbath interpretation. Formula: $W_y$, under declared Leviticus 23:15 Sabbath interpretation and harvest and land condition.
 
 ## Prosperity Promise
 

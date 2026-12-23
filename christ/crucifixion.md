@@ -19,7 +19,7 @@ God originally created mankind to [worship](https://ofgod.info/god/worship) Him 
 
 Therefore, mankind is incapable to fulfill their purpose:
 
-> Blessed be [the God and Father](https://ofgod.info) of our Lord Jesus [Christ](christ.md)... chose us in him before the foundation of the world, that we should **be holy and blameless** before Him. In love He predestined us **for adoption to Himself as sons** through Jesus Christ, according to **the purpose of His will to [the praise](https://eternal.family.net.za/bible/concepts/praise) of His [glorious](https://eternal.family.net.za/bible/concepts/glory) grace**, with which He has blessed us in the Beloved. -- Ephesians 1:3-6 (ESV)
+> Blessed be [the God and Father](https://ofgod.info) of our Lord Jesus [Christ](../christ.md)... chose us in him before the foundation of the world, that we should **be holy and blameless** before Him. In love He predestined us **for adoption to Himself as sons** through Jesus Christ, according to **the purpose of His will to [the praise](https://eternal.family.net.za/bible/concepts/praise) of His [glorious](https://word.ofgod.info/terms/glory) grace**, with which He has blessed us in the Beloved. -- Ephesians 1:3-6 (ESV)
 
 ## The Solution to Save Humanity
 

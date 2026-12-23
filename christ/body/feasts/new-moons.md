@@ -115,7 +115,7 @@ After the Babilonion exile the Israelites committed to:
 
 ### Conditional Date
 
-The start of every lunar month. See [shared formula table](../feasts.draft.md#reasonable-inference) for more details.
+The start of every lunar month. See [shared formula table](../feasts.md#reasonable-inference) for more details.
 
 ## Two Silver Trumpets
 

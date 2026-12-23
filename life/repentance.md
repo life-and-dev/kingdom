@@ -16,6 +16,7 @@ Repentancy's meaning is often reduced to a brief moment of regret or a quick pra
 Without conviction, a person is doomed, as the Prophet Isaiah wrote:
 
 > For the look on their faces bears witness against them:
+>
 > - **they proclaim their sin** like Sodom;
 > - **they do not hide it**.
 >
@@ -167,7 +168,7 @@ There are many such examples in the Old Testament. Some critics argue that these
 
 ### Death
 
-If a person still hardens his heart, those actions may eventually lead to [death](death.md).
+If a person still hardens his heart, those actions may eventually lead to [death](../death.md).
 
 > "Therefore I will judge you, O house of Israel, every one according to his ways, declares the Lord GOD. **Repent and turn from all your transgressions**, lest iniquity **be your ruin**. Cast away from you all the transgressions that you have committed, and make yourselves a new heart and a new spirit!
 >

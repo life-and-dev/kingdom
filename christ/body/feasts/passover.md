@@ -23,7 +23,7 @@ During the final plague, **the LORD passed over Israelite houses marked with lam
 
 The meal was established as a memorial of that deliverance (Exodus 12:3-14,21-27). The account also records a mixed multitude leaving Egypt with Israel (Exodus 12:38), while providing terms for a foreigner who wished to keep Passover among Israel (Exodus 12:48-49).
 
-The Christian interpretation reads the feast in light of [Jesus’ death](../christ/crucifixion.md). The New Testament identifies Christ as the Passover lamb (John 1:29; 1 Corinthians 5:7) and describes gentiles who trust in him as brought near and made fellow citizens with God’s people (Ephesians 2:11-19). In that reading, non-Israelite Christians may find Passover relevant as a biblical reminder of [deliverance from sin](../darkness.md) and [reconciliation to God](../life/righteousness.md) by [Christ](../christ.md).
+The Christian interpretation reads the feast in light of [Jesus’ death](../../crucifixion.md). The New Testament identifies Christ as the Passover lamb (John 1:29; 1 Corinthians 5:7) and describes gentiles who trust in him as brought near and made fellow citizens with God’s people (Ephesians 2:11-19). In that reading, non-Israelite Christians may find Passover relevant as a biblical reminder of [deliverance from sin](../darkness.md) and [reconciliation to God](../../../life/righteousness.md) by [Christ](../../../christ.md).
 
 ## When
 

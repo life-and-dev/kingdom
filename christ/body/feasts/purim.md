@@ -69,7 +69,7 @@ No temple requirement stated in cited text.
 
 Adar date requires calendar assumptions.
 
-See [shared formula table](../feasts.draft.md#reasonable-inference). Under its declared inputs, Gregorian output is exact only after stated calendar method, location, time zone, month lengths, intercalation, and Sabbath interpretation. Under declared Adar identity and intercalation, formula: $B_{y,12}+13$ and $B_{y,12}+14$.
+See [shared formula table](../feasts.md#reasonable-inference). Under its declared inputs, Gregorian output is exact only after stated calendar method, location, time zone, month lengths, intercalation, and Sabbath interpretation. Under declared Adar identity and intercalation, formula: $B_{y,12}+13$ and $B_{y,12}+14$.
 
 ## What Scripture does not authorize or define
 

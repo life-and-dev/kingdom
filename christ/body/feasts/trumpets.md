@@ -89,7 +89,7 @@ Numbers 10:10 may provides broader ritual background for the Feast of Trumpets: 
 
 Calculate seventh-month first day only under declared assumptions.
 
-See [shared formula table](../feasts.draft.md#reasonable-inference). Under its declared inputs, Gregorian output is exact only after stated calendar method, location, time zone, month lengths, intercalation, and Sabbath interpretation. Formula: $B_{y,7}$.
+See [shared formula table](../feasts.md#reasonable-inference). Under its declared inputs, Gregorian output is exact only after stated calendar method, location, time zone, month lengths, intercalation, and Sabbath interpretation. Formula: $B_{y,7}$.
 
 ## Conclusion
 
