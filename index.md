@@ -323,16 +323,16 @@ Comparison:
 | Parable                        | Reality                                                                                               |
 | ------------------------------ | ----------------------------------------------------------------------------------------------------- |
 | The king                       | [God the Father](https://ofgod.info) (Matthew 25:34)                                                  |
-| The king's son                 | [The Son of God](https://son.ofgod.info/titles/son-of-god) (Matthew 3:17)                                               |
+| The king's son                 | [The Son of God](https://son.ofgod.info/titles/son-of-god) (Matthew 3:17)                             |
 | The feast                      | God the Father's rewards (Matthew 5:12)                                                               |
 | The king's servants            | God's servants like John (Matthew 3:1-3), Jesus (Matthew 4:17) and their disciples (Matthew 28:19-20) |
 | Those who were invited         | Israel (Matthew 3:5-6)                                                                                |
 | Those who seized the servants  | The scribes and pharisees (Matthew 21:45-46, 23:13-36)                                                |
 | The city which got burned      | Jerusalem (in 70 AD) (Matthew 23:37-38)                                                               |
-| Those who are not worthy       | The "gentiles" who accept Christ's authority (Matthew 21:43-45, 23:39)                                |
-| The king looking at the guests | The judgement day (John 12:48)                                                                        |
+| Those who are not worthy       | The "gentiles" who accept [Christ's authority](christ.md) (Matthew 21:43-45, 23:39)                                |
+| The king looking at the guests | [The judgement day](death/judgement.md) (John 12:48)                                                  |
 | A man with no wedding garment  | The "wicked servants" that dishonor God's son (Matthew 24:48-51)                                      |
-| Outer darkness                 | [Hell](https://word.ofgod.info/terms/hell) (Matthew 24:51)                             |
+| Outer darkness                 | [Hell](https://word.ofgod.info/terms/hell) (Matthew 24:51)                                            |
 | The few chosen                 | The "faithful servants" of God (Matthew 24:45-47)                                                     |
 
 Explanation:
