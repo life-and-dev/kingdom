@@ -29,7 +29,7 @@ In the beginning, God created humanity with a specific purpose:
 
 and
 
-> The LORD God took the man and put him in the garden of Eden **to work it and keep it.** — Genesis 2:15 (ESV)
+> [The LORD God](https://ofgod.info) took the man and put him in the garden of Eden **to work it and keep it.** — Genesis 2:15 (ESV)
 
 [Eden means "delight"](https://biblehub.com/hebrew/5731.htm) and was a perfect environment created by God for Adam and Eve to live in harmony with Him and creation. In a sense, Eden was the original version of the Kingdom of God.
 
@@ -143,7 +143,7 @@ Jesus taught his disciples what kind of humility is required:
 
 And then James also warned:
 
-> You adulterous people!
+> You adulterous people!  
 > Do you not know that friendship with the world is enmity with God?
 >
 > Therefore whoever wishes to be a friend of the world makes himself an enemy of God.
@@ -349,19 +349,19 @@ Explanation:
 
 When the almighty God of the universe invite guests to His son's special occasion, He expects them to be:
 
-    * to be ready on time (see other parables)
-    * clean (of sin)
-    * with the proper garment (to honor His son)
-    * to live in "[righteousness](life/righteousness.md), peace and joy" with the other attendees which is God Himself, His son and the other guests
+- to be ready on time (see other parables)
+- clean (of sin)
+- with the proper garment (to honor His son)
+- to live in "[righteousness](life/righteousness.md), peace and joy" with the other attendees which is God Himself, His son and the other guests
 
 Only these will be "chosen" for "the wedding feast". In other words, God, the Father will selectively reward (Matthew 5:44-6:20) those who honored His invitation.
 
 Earlier in the same book, Matthew recorded Jesus first teaching:
 
-> Blessed are the [poor in spirit](https://eternal.family.net.za/bible/idioms#poor-in-the-spirit), for [theirs is **the kingdom of heaven**](#who-is-part-of-the-kingdom-of-god).  
+> Blessed are the [poor in spirit](https://word.ofgod.info/idioms/poor-in-spirit), for [theirs is **the kingdom of heaven**](#who-is-part-of-the-kingdom-of-god).  
 > Blessed are those who mourn, for they shall be comforted.  
 > Blessed are the meek, for they shall inherit the earth.  
-> Blessed are those who hunger and thirst for righteousness, for they shall be satisfied.  
+> Blessed are those who hunger and thirst for [righteousness](life/righteousness.md), for they shall be satisfied.  
 > Blessed are the merciful, for they shall receive mercy.  
 > Blessed are the pure in heart, for they shall see God.  
 > Blessed are the peacemakers, for they shall be called [sons of God](https://son.ofgod.info/sons-of-god).  
@@ -399,7 +399,7 @@ You cannot serve two masters. You cannot claim to follow Christ while ignoring H
 
 In other words, [the Spirit](https://ofgod.info) leads those who are born again so that they can see the Kingdom of God.
 
-God has given you everything you need. You have the Holy Spirit if you've truly believed and repented. You have access to His Word. You have brothers and sisters in Christ. You have a mission: to bear fruit, to serve others, to spread the Gospel, to live in righteousness.
+God has given you everything you need. You have the Holy Spirit if you've truly believed and repented. You have [access to His word](https://word.ofgod.info/downloads). You have brothers and sisters in Christ. You have a mission: to bear fruit, to serve others, to spread the Gospel, to live in righteousness.
 
 So what will you do with what God has entrusted to you? Will you be found faithful when the Master returns, or are you just hearing His words and walking away unchanged?
 
